@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="170" viewBox="0 0 560 170" role="img" aria-labelledby="t d">
+<title id="t">CampusOne project card</title><desc id="d">CampusOne college platform concept, represented by connected academic modules.</desc>
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#12252B"/><stop offset="1" stop-color="#20383C"/></linearGradient></defs>
+<rect width="560" height="170" rx="14" fill="url(#a)"/><path d="M22 22H538" stroke="#70DCCB" stroke-opacity=".25"/>
+<text x="26" y="49" font-family="monospace" font-size="11" letter-spacing="2" fill="#70DCCB">01 / BUILD</text><text x="26" y="91" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#F1F4F2">CampusOne</text><text x="26" y="119" font-family="Arial,sans-serif" font-size="13" fill="#B7C6C5">A connected college workspace</text><text x="26" y="146" font-family="monospace" font-size="9" letter-spacing="1" fill="#83A19E">REACT  /  TYPESCRIPT  /  SUPABASE</text>
+<g transform="translate(390 30)" stroke="#70DCCB" stroke-width="1.5" fill="none"><rect x="40" y="5" width="70" height="43" rx="6" fill="#102026"/><rect x="0" y="72" width="70" height="42" rx="6" fill="#102026"/><rect x="82" y="72" width="70" height="42" rx="6" fill="#102026"/><path d="M75 48V59H35V72M75 59H117V72"/><circle cx="75" cy="59" r="4" fill="#70DCCB"/><path d="M54 20H96M54 28H88M54 36H78M14 87H56M14 96H48M96 87H138M96 96H131" stroke-opacity=".7"/></g>
+</svg>

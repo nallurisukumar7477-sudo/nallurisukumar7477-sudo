@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="170" viewBox="0 0 560 170" role="img" aria-labelledby="t d">
+<title id="t">More experiments card</title><desc id="d">Geometric connected nodes representing prototypes and ongoing experiments.</desc>
+<defs><linearGradient id="d" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#20252D"/><stop offset="1" stop-color="#30313A"/></linearGradient></defs>
+<rect width="560" height="170" rx="14" fill="url(#d)"/><path d="M22 22H538" stroke="#B7A3D8" stroke-opacity=".3"/>
+<text x="26" y="49" font-family="monospace" font-size="11" letter-spacing="2" fill="#C4B1E6">04 / EXPERIMENT</text><text x="26" y="91" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#F1F4F2">The Lab</text><text x="26" y="119" font-family="Arial,sans-serif" font-size="13" fill="#C1BBCB">Prototypes, practice and work in progress.</text><text x="26" y="146" font-family="monospace" font-size="9" letter-spacing="1" fill="#B7A3D8">OPEN REPOSITORIES  /  FOLLOW THE BUILDS</text>
+<g transform="translate(390 29)" fill="none" stroke="#B7A3D8" stroke-width="1.6"><path d="M23 28 75 8 125 34 75 63 23 28ZM23 28V88L75 116V63M125 34V91L75 116" stroke-opacity=".75"/><path d="M75 8V63" stroke-dasharray="3 5"/><circle cx="75" cy="8" r="6" fill="#252B35"/><circle cx="23" cy="28" r="5" fill="#252B35"/><circle cx="125" cy="34" r="5" fill="#252B35"/><circle cx="75" cy="116" r="6" fill="#B7A3D8"/><path d="M75 63 48 79 48 97M75 63 101 78 101 97" stroke-dasharray="3 5"/></g>
+</svg>
