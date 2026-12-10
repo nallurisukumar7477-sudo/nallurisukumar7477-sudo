@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" role="img" aria-label="Teal line divider">
-  <path d="M0 14H520L540 4H660L680 14H1200" stroke="#70DCCB" stroke-opacity=".55" stroke-width="1.4" fill="none"/>
-  <circle cx="600" cy="14" r="4" fill="#70DCCB"/>
-  <circle cx="600" cy="14" r="9" stroke="#70DCCB" stroke-opacity=".25" fill="none"/>
-</svg>
